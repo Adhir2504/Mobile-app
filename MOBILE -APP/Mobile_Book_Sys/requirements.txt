@@ -1,0 +1,5 @@
+# Sports Facility Booking Mobile App
+# Requirements for Flet mobile application
+
+flet>=0.21.0
+httpx>=0.24.0
